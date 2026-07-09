@@ -59,7 +59,7 @@ export async function GET() {
               lineHeight: 1.15,
             }}
           >
-            I Built an E-Commerce Website
+            I Built an E-Commerce Site
           </div>
           <div
             style={{
@@ -71,7 +71,7 @@ export async function GET() {
               lineHeight: 1.15,
             }}
           >
-            with Zero Coding Experience
+            Five Minutes at a Time
           </div>
         </div>
 

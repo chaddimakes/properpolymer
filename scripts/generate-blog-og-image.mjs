@@ -39,7 +39,7 @@ const svg = `
     text-anchor="middle"
     dominant-baseline="middle"
     letter-spacing="-2"
-  >I Built an E-Commerce Website</text>
+  >I Built an E-Commerce Site</text>
 
   <!-- title line 2 (orange) -->
   <text
@@ -52,7 +52,7 @@ const svg = `
     text-anchor="middle"
     dominant-baseline="middle"
     letter-spacing="-2"
-  >with Zero Coding Experience</text>
+  >Five Minutes at a Time</text>
 
   <!-- subtitle (white) -->
   <text

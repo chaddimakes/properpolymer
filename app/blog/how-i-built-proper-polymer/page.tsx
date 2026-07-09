@@ -1,15 +1,14 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "I Built an E-Commerce Website with Zero Coding Experience — Here's How",
+  title: "I Built an E-Commerce Site Five Minutes at a Time",
   description:
     "The side business was always the plan. The website was always the excuse. Claude helped me run out of excuses.",
   alternates: {
     canonical: "/blog/how-i-built-proper-polymer",
   },
   openGraph: {
-    title:
-      "I Built an E-Commerce Website with Zero Coding Experience — Here's How",
+    title: "I Built an E-Commerce Site Five Minutes at a Time",
     description:
       "The side business was always the plan. The website was always the excuse. Claude helped me run out of excuses.",
     url: "/blog/how-i-built-proper-polymer",
@@ -19,14 +18,13 @@ export const metadata: Metadata = {
         url: "https://www.properpolymer.com/og/blog",
         width: 1200,
         height: 630,
-        alt: "I Built an E-Commerce Website with Zero Coding Experience",
+        alt: "I Built an E-Commerce Site Five Minutes at a Time",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "I Built an E-Commerce Website with Zero Coding Experience — Here's How",
+    title: "I Built an E-Commerce Site Five Minutes at a Time",
     description:
       "The side business was always the plan. The website was always the excuse. Claude helped me run out of excuses.",
     images: ["https://www.properpolymer.com/og/blog"],
@@ -63,8 +61,7 @@ export default function HowIBuiltProperPolymer() {
 
         {/* Title */}
         <h1 className="mb-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-          I Built an E-Commerce Website with Zero Coding Experience
-          &mdash;&nbsp;Here&rsquo;s How
+          I Built an E-Commerce Site Five Minutes at a Time
         </h1>
 
         {/* Subtitle */}

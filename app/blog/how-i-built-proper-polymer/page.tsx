@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: "https://www.properpolymer.com/og/blog",
+        url: "https://www.properpolymer.com/og-blog.jpg",
         width: 1200,
         height: 630,
         alt: "I Built an E-Commerce Site Five Minutes at a Time",
